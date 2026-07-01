@@ -1,0 +1,65 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python packaging/build outputs
+*.egg-info/
+build/
+dist/
+site/
+
+# Test, lint, and coverage caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local OpenCode/agent metadata
+.atl/
+
+# Datasets and downloaded repositories
+data/
+datasets/
+VIDVIP/
+Cityscapes/
+repos/
+
+# Model checkpoints, exports, and large ML artifacts
+checkpoints/
+models/
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*.weights
+
+# Generated experiment and inference outputs
+runs/
+outputs/
+results/
+eval_results_*.csv
+analysis_summary.csv
+*.mp4
+*.avi
+*.mov
+*.mkv

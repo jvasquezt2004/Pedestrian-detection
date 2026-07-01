@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vision-tools"
+version = "0.1.0"
+description = "Pedestrian urban obstacle detection and monocular distance estimation utilities."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Jorge Alonso Vasquez Trujillo" },
+    { name = "Aldo Yael Hernandez Flores" },
+    { name = "Daniel Sanchez Ruiz" },
+    { name = "Jesus Garcia Ramirez" },
+]
+
+[project.scripts]
+vision-detect = "vision_tools.cli.detect:main"
+vision-label = "vision_tools.cli.label:main"
+vision-evaluate = "vision_tools.cli.evaluate:main"
+vision-visualize = "vision_tools.cli.visualize:main"
+
+[tool.setuptools]
+package-dir = { "vision_tools" = "." }
+packages = [
+    "vision_tools",
+    "vision_tools.cli",
+    "vision_tools.depth",
+    "vision_tools.detection",
+    "vision_tools.evaluation",
+    "vision_tools.labeling",
+    "vision_tools.pipeline",
+    "vision_tools.preprocessing",
+    "vision_tools.visualization",
+]

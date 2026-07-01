@@ -1,0 +1,11 @@
+numpy>=1.26
+opencv-python>=4.9
+Pillow>=10.0
+torch>=2.2
+torchvision>=0.17
+tqdm>=4.66
+ultralytics>=8.3
+timm>=1.0
+
+# Optional: required only when using --depth-model depth-anything.
+# depth-anything-v2
